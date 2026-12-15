@@ -11,7 +11,7 @@
 ### 🚀 About Me
 > *"I build practical software and hardware that solve real problems for businesses and communities in Tanzania and beyond."*
 >
-> I'm a **Computer Engineering graduate (Upper Second Class, 2026)** from Mbeya University of Science and Technology (MUST), and **Co-Founder & Lead Developer of [KianvoSoft](https://kianvo.imforia.co.tz)**, a registered Tanzanian software company.
+> I'm a **Computer Engineering graduate** from Mbeya University of Science and Technology (MUST), and **Co-Founder & Lead Developer of [KianvoSoft](https://kianvo.imforia.co.tz)**, a registered Tanzanian software company.
 >
 > - 🌐 Full-stack development: from database design to deployment on Linux servers
 > - 🔌 IoT & embedded systems: sensors, LoRa, MQTT and PCB design
