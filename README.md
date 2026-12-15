@@ -1,77 +1,84 @@
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=4000&pause=1000&color=38F752&center=true&vCenter=true&width=700&lines=Hi+👋+I'm+Akila+Joseph;Computer+Engineer+⚡;Full+Stack+Developer+🌐;Content+Creator+🎥;Startup+Co-Founder+🚀" alt="Header Typing Animation" />
-</div>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=AkilaJoseph&color=blueviolet&style=flat-square" alt="Profile views" /> 
-</div>
-
+---
+name: short-explainer-videos
+description: Use when making short vertical explainer or tutorial videos (TikTok, Reels, Shorts) with motion graphics, synced captions, SFX, cover and outro, following the creator's own brand kit.
 ---
 
-### 🚀 About Me
-> *"Passionate about building practical software solutions that address real-world challenges in Tanzania and beyond."* [cite: 10]
->
-> I'm a motivated Computer Engineering student at Mbeya University of Science and Technology (MUST)[cite: 9]. My work focuses on:
-> - 🌐 Full-stack web development, system architecture, and database design [cite: 9]
-> - 🚀 Co-founding and growing my technology startup, KianvoSoft [cite: 11, 67]
-> - 👨‍🏫 Co-leading MUST-CODE & Circuit Society to teach programming and electronics [cite: 31]
-> - 🎥 Creating educational technology-focused content for social media [cite: 41]
->
-> When I'm not coding enterprise systems or managing IT infrastructure [cite: 15, 20], you'll find me mentoring students or exploring computer vision models like YOLOv11[cite: 34, 108].
+# Short explainer videos (motion graphics + captions)
 
----
+Makes 20 to 60 second vertical videos that teach one idea or one task, step by step. Visuals are built as an animated HTML page, rendered frame by frame, then mixed with voice, music and sound effects.
 
-### 🛠️ Tech Stack
-<div align="center">
-  
-| **Category** | **Technologies** |
-|--------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)                                        |
-| **Web & DB** | ![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white)                 |
-| **AI & Vision** | ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white) ![YOLOv11](https://img.shields.io/badge/YOLOv11-00FFFF?logo=yolo&logoColor=black) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)                                                                                                             |
-| **Tools & DevOps** | ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visual-studio-code&logoColor=white)                                                                                                              |
+## 0. Brand kit (fill this in before the first video)
+Ask the creator for anything still empty, then reuse it in every video. Never invent a logo, never use another creator's branding.
 
-</div>
+- Brand / channel name: ____
+- Handle: ____
+- Tagline or sign-off line (used in outro): ____
+- Primary color (hex): ____
+- Accent color (hex): ____
+- Background color (hex, dark or light): ____
+- Heading font (file or Google Font name): ____
+- Body / caption font: ____
+- Logo file (PNG with transparent background): ____
+- Creator photo or cutout for cover and outro (optional): ____
+- Voice source: own recording / cloned voice in a TTS tool / no voice (captions + music)
+- Language and speaking style (e.g. casual, which English tech words to keep): ____
+- Words or topics never to use: ____
+- Music style: ____
 
----
+Save the kit in the project or memory so later videos stay consistent.
 
-### 🌟 Featured Projects
+## 1. Plan the episode
+1. One topic per video. Write a hook for the first 2 seconds: a question or a pain the viewer feels.
+2. Write the script in short phrases (one idea per phrase), 25 to 35 seconds when read aloud. End with what is next and a call to follow.
+3. Split the script into scenes: hook, 2 to 4 step scenes, result or success, end card.
+4. For each scene choose the visual: icon + big word, terminal, browser or app screenshot, diagram, card list.
+5. Show the creator the script and scene list before building.
 
-<div align="center">
+## 2. Voice
+- Own recording: quiet room, phone 15 to 20 cm from the mouth, export WAV/M4A (not a compressed chat voice note).
+- Cloned voice in a TTS tool: generate from the approved script; write tech words the way they are spoken ("dot", "dash") so the voice reads them right. Only clone the creator's own voice, with their permission.
+- No voice: pace the scenes by reading time (about 0.35 s per word, minimum 1.5 s per phrase) and raise the music a little.
+- Get word or phrase timestamps (from the TTS tool or by detecting speech segments with ffmpeg silencedetect) so visuals and captions follow the voice.
 
-| Project | Description | Technologies | Preview |
-|---------|-------------|--------------|---------|
-| **[Imforia](https://imforia.co.tz)** <br> 💊 | Pharmacy & Cosmetics Shop Management System [cite: 45, 46] | ![Django](https://img.shields.io/badge/-Django-092E20) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192) [cite: 46] | ![Imforia Preview](https://via.placeholder.com/400x200/092E20/FFFFFF?text=Imforia+System) |
-| **[MjenziPOS](https://mjenzipos.co.tz)** <br> 🛠️ | Point-of-sale platform tailored for hardware shops [cite: 52, 53] | ![Django](https://img.shields.io/badge/-Django-092E20) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192) [cite: 52] | ![MjenziPOS Preview](https://via.placeholder.com/400x200/316192/FFFFFF?text=MjenziPOS) |
-| **SPARKS** <br> 🎓 | Student Progress & Academic Records Keeping System [cite: 56] | ![FastAPI](https://img.shields.io/badge/-FastAPI-009688) ![React](https://img.shields.io/badge/-React-20232A) [cite: 57] | ![SPARKS Preview](https://via.placeholder.com/400x200/009688/FFFFFF?text=SPARKS+Platform) |
-| **[KianvoSoft](https://kianvo.imforia.co.tz)** <br> 🚀 | Technology startup company portfolio website [cite: 66, 68] | ![Django](https://img.shields.io/badge/-Django-092E20) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E) [cite: 66] | ![Kianvo Preview](https://via.placeholder.com/400x200/F7DF1E/000000?text=KianvoSoft) |
+## 3. Build the visuals (HTML + CSS animation)
+- Canvas 1080x1920. Every element animates with CSS keyframes that start at an absolute time (animation-delay in seconds) taken from the phrase timestamps.
+- Scenes: absolutely positioned layers that fade or swipe in at their start time and out at their end time.
+- Motion: pop-in with a slight overshoot, small camera zooms (1.1 to 1.2 max so text is never cut), swipes between scenes, gentle Ken Burns on backgrounds, a short white flash on hard cuts.
+- Icons: line icons (e.g. Lucide) drawn in a hand-sketched style or clean flat style, never emoji inside the video.
+- Terminal scenes: commands type in character by character with a key sound every few letters; output appears after.
+- Screenshot scenes: real screenshots where allowed; otherwise clean mockups. Zoom to the button being explained, add a cursor, click ring and a highlighted "pop" copy of the button.
+- Step label at the top (short, 2 to 5 words) for every step.
+- Captions: bottom area, 3 to 4 words at a time, current word highlighted in the accent color, synced to the timestamps.
+- Small badge top-left with the series name and episode number, and a progress bar of episodes.
+- Backgrounds: brand background color or a blurred, darkened photo; avoid heavy gradients.
+- Keep everything inside safe margins: nothing important in the top 200 px or behind the platform's right-side buttons and bottom caption bar.
 
-</div>
+## 4. Render
+1. Open the HTML in a headless browser (Playwright, Chromium) at 1080x1920.
+2. For each frame, pause all animations and set their time:
+   `for (const a of document.getAnimations()) { a.pause(); a.currentTime = t * 1000; }`
+3. Screenshot as JPEG and pipe frames to ffmpeg: `-f image2pipe -framerate 60 -c:v mjpeg -i -` then `-c:v libx264 -crf 16 -pix_fmt yuv420p`.
+4. Before a full render, render 8 to 10 preview frames (one per scene) into a contact sheet and check: no cut text, no overlaps with captions, icons visible, steps in the right order.
 
----
+## 5. Sound
+- SFX: whoosh on scene changes, pop on cards and icons, click on button presses, key taps while typing, ding or sparkle on success, a short boom on the hook. Log each SFX time while building the scenes and mix them into one track.
+- Music: soft, low under the voice, ducked when the voice speaks (sidechain compression), fade in and out.
+- Voice: high-pass around 80 Hz, light compression, slight presence boost.
+- Final loudness about -14 LUFS, true peak -1.5 dB, AAC 256k.
 
-### 📊 GitHub Analytics
-<div align="center">
-  
-| ![Akila's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AkilaJoseph&show_icons=true&theme=tokyonight&include_all_commits=true) | ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AkilaJoseph&layout=compact&theme=tokyonight&langs_count=8) |
-|---------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
-| ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=AkilaJoseph&theme=tokyonight)                                             | ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=AkilaJoseph&theme=github-compact)                          |
+## 6. Cover, outro, export
+- Cover / thumbnail: series name, episode number, a 2 to 4 word title, one icon, brand colors, optional creator photo. Put it on the first 0.4 seconds of the video so the preview frame is never dark.
+- Outro (3 to 4 s): brand sign-off line, logo or photo, handle, short sound. Reuse the same outro on every episode.
+- Export MP4, 1080x1920, H.264 + AAC, `-movflags +faststart`. Name files `series_ep0N_topic.mp4`.
 
-</div>
+## 7. Post
+- Title with the words people search for (check the platform's search insights).
+- Caption: one-line hook, 3 to 4 steps with check marks, what comes next, "save this" and a comment prompt, then 6 to 9 relevant hashtags.
+- Pin a comment with any commands or links viewers need to copy.
+- Mix content types over the week: teaching (authority), quick tips (growth), personal story (authenticity), opinions (beliefs), results and client work (proof).
 
----
-
-### 📬 Connect With Me
-<div align="center">
-  
-[![Email](https://img.shields.io/badge/Email-akilabodyjoseph@gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:akilabodyjoseph@gmail.com) [cite: 3]
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Akila_Joseph-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/akila-joseph-382045314)
-[![Portfolio](https://img.shields.io/badge/Portfolio-akila.luotech.co.tz-FF4088?logo=google-chrome&logoColor=white)](https://akila.luotech.co.tz) [cite: 4]
-
-
-</div>
-
-<div align="center">
-  <br>
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="Coding GIF">
-</div>
+## Rules
+- Do not show behind-the-scenes of the tooling unless the creator asks.
+- Do not show client data or client work without permission.
+- Check every technical fact and command before it goes on screen.
+- Do not copy another creator's brand, scripts or footage.
